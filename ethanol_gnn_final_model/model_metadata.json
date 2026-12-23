@@ -1,0 +1,39 @@
+{
+    "project": "Ethanol energy-force learning",
+    "reference_method": "MMFF94",
+    "molecule": "Ethanol",
+    "smiles": "CCO",
+    "num_atoms": 9,
+    "dataset_size": 2000,
+    "train_size": 1296,
+    "validation_size": 352,
+    "test_size": 352,
+    "total_training_epochs": 300,
+    "selected_epoch": 296,
+    "energy_reference": -1.517097577147183,
+    "sigma_E": 8.777982774275266,
+    "sigma_F": 29.3552816570213,
+    "energy_unit": "kcal/mol",
+    "force_unit": "kcal/mol/angstrom",
+    "coordinate_unit": "angstrom",
+    "training_precision": "float32",
+    "pytorch_version": "2.14.1+cu130",
+    "architecture": {
+        "class_name": "ImprovedGNN",
+        "model_type": "Radial-angular energy-based GNN",
+        "hidden_dim": 32,
+        "num_interaction_layers": 3,
+        "num_radial_basis": 16,
+        "radial_gamma": 8.0,
+        "cutoff_A": 5.0,
+        "num_angular_basis": 3,
+        "num_parameters": 25313,
+        "force_prediction": "Negative energy gradient"
+    },
+    "test_metrics": {
+        "energy_MAE": 0.124703,
+        "energy_RMSE": 0.183193,
+        "force_MAE": 0.532065,
+        "force_RMSE": 0.870497
+    }
+}

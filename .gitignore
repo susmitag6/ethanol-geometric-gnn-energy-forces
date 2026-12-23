@@ -1,0 +1,20 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+.env
+.DS_Store
+checkpoints/
+ethanol_gnn_checkpoints/
+/copy_organize_portfolio_files.sh
+
+/privacy_portability_reproducibility_checks.sh
+/clean_portfolio_notebooks.sh
+
+# Local maintenance files
+*.swp
+*.swo
+/clean_notebooks_and_update_documentation.py
+/clean_notebooks_and_update_documentation.sh
+/Final_repository_review.sh
+/Final_repository_review.sh
